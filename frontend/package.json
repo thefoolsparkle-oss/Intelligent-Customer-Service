@@ -1,0 +1,36 @@
+{
+  "name": "shop-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8081",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true});require('fs').rmSync('node_modules/.vite',{recursive:true,force:true})\"",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@better-scroll/core": "^2.5",
+    "@element-plus/icons-vue": "^2.0.10",
+    "axios": "^1.2.2",
+    "dompurify": "^3.4.10",
+    "echarts": "^6.1.0",
+    "element-plus": "^2.2.27",
+    "pinia": "^2.0.27",
+    "pinia-plugin-persist": "^1.0",
+    "sass": "^1.57.1",
+    "marked": "^15.0.0",
+    "vant": "^4.0",
+    "vue": "^3.2.41",
+    "vue-router": "^4.0.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^3.2.0",
+    "@vue/test-utils": "^2.4.11",
+    "jsdom": "^29.1.1",
+    "less": "^4.6.4",
+    "vite": "^3.2.3",
+    "vitest": "^4.1.9"
+  }
+}
